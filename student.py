@@ -1,4 +1,5 @@
-name="Manju Main"
+
+name="Manju"
 year=3
 phone=6300000
 course="B.Tech"
